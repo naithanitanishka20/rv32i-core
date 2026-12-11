@@ -1,0 +1,16 @@
+# Simulation output
+*.vcd
+*.vvp
+*.out
+*.wlf
+
+# Vivado
+*.jou
+*.log
+.Xil/
+*.cache/
+*.runs/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.str
