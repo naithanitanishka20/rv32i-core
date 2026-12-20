@@ -5,7 +5,7 @@ single-cycle first, then a 5-stage pipeline.
 
 ## Status
 - [X] ALU + testbench
-- [ ] Register file + testbench
+- [X] Register file + testbench
 - [ ] Immediate generator
 - [ ] Control unit
 - [ ] Single-cycle core
