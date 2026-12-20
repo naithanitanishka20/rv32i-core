@@ -4,7 +4,7 @@ SystemVerilog implementation of a 32-bit RV32I processor, built in stages:
 single-cycle first, then a 5-stage pipeline.
 
 ## Status
-- [ ] ALU + testbench
+- [X] ALU + testbench
 - [ ] Register file + testbench
 - [ ] Immediate generator
 - [ ] Control unit
