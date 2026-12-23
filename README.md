@@ -7,7 +7,7 @@ single-cycle first, then a 5-stage pipeline.
 - [X] ALU + testbench
 - [X] Register file + testbench
 - [X] Immediate generator
-- [ ] Control unit
+- [X] Control unit
 - [ ] Single-cycle core
 - [ ] Verified with programs
 - [ ] Timing report
