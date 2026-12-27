@@ -8,8 +8,8 @@ single-cycle first, then a 5-stage pipeline.
 - [X] Register file + testbench
 - [X] Immediate generator
 - [X] Control unit
-- [ ] Single-cycle core
-- [ ] Verified with programs
+- [X] Single-cycle core
+- [X] Verified with programs
 - [ ] Timing report
 
 ## Folders
