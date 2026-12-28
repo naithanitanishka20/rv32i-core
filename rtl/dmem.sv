@@ -7,16 +7,16 @@ module dmem (
     output logic [31:0] rdata
 );
 
-    logic [7:0] mem [0:1023];            // 1 KB, byte addressable, little-endian
+    logic [7:0] mem [0:255];             // 256 B, byte addressable, little-endian
 
-    logic [9:0] a0, a1, a2, a3;
-    assign a0 = addr[9:0];
-    assign a1 = addr[9:0] + 10'd1;
-    assign a2 = addr[9:0] + 10'd2;
-    assign a3 = addr[9:0] + 10'd3;
+    logic [7:0] a0, a1, a2, a3;
+    assign a0 = addr[7:0];
+    assign a1 = addr[7:0] + 8'd1;
+    assign a2 = addr[7:0] + 8'd2;
+    assign a3 = addr[7:0] + 8'd3;
 
     initial begin
-        for (int i = 0; i < 1024; i++)
+        for (int i = 0; i < 256; i++)
             mem[i] = 8'h00;
     end
 

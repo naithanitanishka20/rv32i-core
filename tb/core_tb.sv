@@ -5,7 +5,7 @@ module core_tb;
     int tests  = 0;
     int cycles = 0;
 
-    core dut (.clk(clk), .reset(reset));
+    core dut (.clk(clk), .reset(reset), .dbg_pc(), .dbg_result());
 
     always #5 clk = ~clk;
 

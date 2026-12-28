@@ -1,6 +1,8 @@
 module core (
     input logic clk,
-    input logic reset
+    input logic reset,
+    output logic [31:0] dbg_pc,      // observable outputs so synthesis keeps the logic
+    output logic [31:0] dbg_result
 );
 
     // ---------------- signals ----------------
@@ -82,5 +84,8 @@ module core (
     assign pc_next = jalr                    ? {alu_result[31:1], 1'b0} :   // JALR: (rs1 + imm), bit 0 cleared
                      (jump | branch_taken)   ? pc_target :                  // JAL or taken branch
                                                pc_plus4;
+
+    assign dbg_pc     = pc;
+    assign dbg_result = result;
 
 endmodule
