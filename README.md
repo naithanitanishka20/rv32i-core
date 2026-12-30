@@ -10,8 +10,8 @@ single-cycle first, then a 5-stage pipeline.
 - [X] Control unit
 - [X] Single-cycle core
 - [X] Verified with programs
-- [ ] Timing report
-
+- [X] Timing report
+Baseline (Artix-7, Vivado 2018.2): ~50% LUT, timing closed at 55 MHz (18 ns clock), critical path ≈17.8 ns.
 ## Folders
 - rtl/  design files
 - tb/   testbenches
